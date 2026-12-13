@@ -1,4 +1,4 @@
-##Asia Springs   Professional Self Assessment
+##  Professional Self Assessment
 
 Throughout my time in the Computer Science program at Southern New Hampshire University, I have developed technical skills and a better understanding of how technology is designed, developed, maintained, and secured. When I first started the program, I was interested in technology and wanted to pursue a career in IT. As I progressed through my coursework, I gained experience in software development, networking, databases, and cybersecurity. These experiences helped me identify my strengths, improve my problem-solving abilities, and develop professional goals that focus on building reliable and secure technology solutions.
 
