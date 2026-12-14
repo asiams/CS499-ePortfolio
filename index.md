@@ -17,22 +17,51 @@ This assessment discusses my growth throughout the Computer Science program, the
 
 This enhancement introduces a weight progress dashboard that displays the user's starting weight, current weight, goal weight, and progress.
 
-- [Original Application Files](./software-design/original/)
-- [Enhanced Application Files](./software-design/enhanced/)
+**Original Application Code:**
+- [DatabaseHelper.java](https://github.com/asiams/CS499-ePortfolio/blob/main/software-design/original/DatabaseHelper.java)
+- [MainActivity.java](https://github.com/asiams/CS499-ePortfolio/blob/main/software-design/original/MainActivity.java)
+- [WeightHistoryActivity.java](https://github.com/asiams/CS499-ePortfolio/blob/main/software-design/original/WeightHistoryActivity.java)
+- [AndroidManifest.xml](https://github.com/asiams/CS499-ePortfolio/blob/main/software-design/original/AndroidManifest.xml)
+- [activity_main.xml](https://github.com/asiams/CS499-ePortfolio/blob/main/software-design/original/activity_main.xml)
+- [weight_history.xml](https://github.com/asiams/CS499-ePortfolio/blob/main/software-design/original/weight_history.xml)
+- [notifications.xml](https://github.com/asiams/CS499-ePortfolio/blob/main/software-design/original/notifications.xml)
+
+**Enhanced Application Code:**
+- [DatabaseHelper.java](https://github.com/asiams/CS499-ePortfolio/blob/main/software-design/enhanced/DatabaseHelper.java)
+- [MainActivity.java](https://github.com/asiams/CS499-ePortfolio/blob/main/software-design/enhanced/MainActivity.java)
+- [WeightHistoryActivity.java](https://github.com/asiams/CS499-ePortfolio/blob/main/software-design/enhanced/WeightHistoryActivity.java)
+- [AndroidManifest.xml](https://github.com/asiams/CS499-ePortfolio/blob/main/software-design/enhanced/AndroidManifest.xml)
+- [activity_main.xml](https://github.com/asiams/CS499-ePortfolio/blob/main/software-design/enhanced/activity_main.xml)
+- [weight_history.xml](https://github.com/asiams/CS499-ePortfolio/blob/main/software-design/enhanced/weight_history.xml)
+- [notifications.xml](https://github.com/asiams/CS499-ePortfolio/blob/main/software-design/enhanced/notifications.xml)
 
 ### 2. Algorithms and Data Structures
 
 This enhancement adds weight trend analysis by organizing saved records, calculating averages, and comparing recent entries.
 
-- [Original Application Files](./algorithms-data-structures/original/)
-- [Enhanced Application Files](./algorithms-data-structures/enhanced/)
+**Original Application Code:**
+- [DatabaseHelper.java](https://github.com/asiams/CS499-ePortfolio/blob/main/algorithms-data-structures/original/DatabaseHelper.java)
+- [MainActivity.java](https://github.com/asiams/CS499-ePortfolio/blob/main/algorithms-data-structures/original/MainActivity.java)
+- [WeightHistoryActivity.java](https://github.com/asiams/CS499-ePortfolio/blob/main/algorithms-data-structures/original/WeightHistoryActivity.java)
+
+**Enhanced Application Code:**
+- [DatabaseHelper.java](https://github.com/asiams/CS499-ePortfolio/blob/main/algorithms-data-structures/enhanced/DatabaseHelper.java)
+- [MainActivity.java](https://github.com/asiams/CS499-ePortfolio/blob/main/algorithms-data-structures/enhanced/MainActivity.java)
+- [WeightHistoryActivity.java](https://github.com/asiams/CS499-ePortfolio/blob/main/algorithms-data-structures/enhanced/WeightHistoryActivity.java)
 
 ### 3. Databases
 
 This enhancement improves the SQLite database by connecting weight entries and goal weights to individual user accounts.
 
-- [Original Application Files](./databases/original/)
-- [Enhanced Application Files](./databases/enhanced/)
+**Original Application Code:**
+- [DatabaseHelper.java](https://github.com/asiams/CS499-ePortfolio/blob/main/databases/original/DatabaseHelper.java)
+- [MainActivity.java](https://github.com/asiams/CS499-ePortfolio/blob/main/databases/original/MainActivity.java)
+- [WeightHistoryActivity.java](https://github.com/asiams/CS499-ePortfolio/blob/main/databases/original/WeightHistoryActivity.java)
+
+**Enhanced Application Code:**
+- [DatabaseHelper.java](https://github.com/asiams/CS499-ePortfolio/blob/main/databases/enhanced/DatabaseHelper.java)
+- [MainActivity.java](https://github.com/asiams/CS499-ePortfolio/blob/main/databases/enhanced/MainActivity.java)
+- [WeightHistoryActivity.java](https://github.com/asiams/CS499-ePortfolio/blob/main/databases/enhanced/WeightHistoryActivity.java)
 
 ## Milestone Narratives
 
