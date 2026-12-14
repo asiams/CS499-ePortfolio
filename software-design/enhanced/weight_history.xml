@@ -1,0 +1,216 @@
+
+
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- ScrollView allows the user to scroll through the entire weight history screen. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Main vertical container for the dashboard, weight history, and input fields. -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Displays the title of the weight history screen. -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:gravity="center"
+            android:text="Weight History"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <!-- Section heading for the user's overall weight progress. -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Weight Progress Dashboard"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Displays the user's first recorded weight. -->
+        <TextView
+            android:id="@+id/startingWeightText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="8dp"
+            android:text="Starting Weight: --"
+            android:textSize="16sp" />
+
+        <!-- Displays the user's most recent weight entry. -->
+        <TextView
+            android:id="@+id/currentWeightText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="8dp"
+            android:text="Current Weight: --"
+            android:textSize="16sp" />
+
+        <!-- Shows the difference between the starting and current weight. -->
+        <TextView
+            android:id="@+id/weightChangeText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="8dp"
+            android:text="Weight Change: --"
+            android:textSize="16sp" />
+
+        <!-- Displays the user's saved goal weight. -->
+        <TextView
+            android:id="@+id/dashboardGoalWeightText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="8dp"
+            android:text="Goal Weight: --"
+            android:textSize="16sp" />
+
+        <!-- Shows the user's calculated progress toward the goal. -->
+        <TextView
+            android:id="@+id/goalProgressText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="8dp"
+            android:text="Goal Progress: --"
+            android:textSize="16sp" />
+
+        <!-- Section added for the Algorithms and Data Structures enhancement. -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="8dp"
+            android:text="Weight Trend Analysis"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <!-- Displays the average of the user's recorded weights. -->
+        <TextView
+            android:id="@+id/averageWeightText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="8dp"
+            android:text="Average Weight: --"
+            android:textSize="16sp" />
+
+        <!-- Compares the two most recent weight entries. -->
+        <TextView
+            android:id="@+id/recentComparisonText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="8dp"
+            android:text="Recent Comparison: --"
+            android:textSize="16sp" />
+
+        <!-- Displays whether the user's weight trend is increasing, decreasing, or stable. -->
+        <TextView
+            android:id="@+id/weightTrendText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="8dp"
+            android:text="Weight Trend: --"
+            android:textSize="16sp" />
+
+        <!-- Table used to display saved weight records and their available actions. -->
+        <TableLayout
+            android:id="@+id/weightTable"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:stretchColumns="*">
+
+            <!-- Column headings for the weight history records. -->
+            <TableRow
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:padding="8dp"
+                    android:text="Date"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:padding="8dp"
+                    android:text="Weight"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:padding="8dp"
+                    android:text="Edit"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:padding="8dp"
+                    android:text="Delete"
+                    android:textStyle="bold" />
+
+            </TableRow>
+
+        </TableLayout>
+
+        <!-- Input field where users enter the date of a weight record. -->
+        <EditText
+            android:id="@+id/dateInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:hint="Enter Date (MM/DD/YY)"
+            android:inputType="date"
+            android:minHeight="48dp" />
+
+        <!-- Input field for entering a weight value. -->
+        <EditText
+            android:id="@+id/weightInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Weight"
+            android:inputType="numberDecimal"
+            android:minHeight="48dp" />
+
+        <!-- Saves a new weight record to the database. -->
+        <Button
+            android:id="@+id/buttonAddWeight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Weight" />
+
+        <!-- Updates an existing record selected from the weight history table. -->
+        <Button
+            android:id="@+id/buttonUpdateWeight"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:enabled="false"
+            android:text="Update Weight" />
+
+        <!-- Section for entering and saving a personal weight goal. -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Goal Weight"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <!-- Input field for the user's desired goal weight. -->
+        <EditText
+            android:id="@+id/goalWeightInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Goal Weight"
+            android:inputType="numberDecimal"
+            android:minHeight="48dp" />
+
+        <!-- Saves the entered goal weight for the user's account. -->
+        <Button
+            android:id="@+id/buttonSaveGoal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Goal Weight" />
+
+    </LinearLayout>
+
+</ScrollView>
